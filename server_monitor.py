@@ -1,7 +1,9 @@
 import psutil
 
 def get_cpu_usage():
-	print(f"CPU Usage : {psutil.cpu_percent(interval=1)}%")
+	cpu_usage = psutil.cpu_percent(interval=1)
+	return cpu_usage
 
-
-get_cpu_usage()
+if __name__ == "__main__":
+	cpu = get_cpu_usage()
+	print(f"CPU Usage: {cpu}%")
