@@ -13,7 +13,7 @@ def failed_login_counter(lines):
 	for line in lines:
 		if "Failed" in line:
 			word = line.split()
-			ip_add = word[-1]
+			ip_add = word[10]
 			if ip_add in failed_attempts:
 				failed_attempts[ip_add] += 1
 			else:
