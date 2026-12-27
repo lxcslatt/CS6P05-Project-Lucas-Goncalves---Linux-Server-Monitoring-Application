@@ -1,15 +1,10 @@
 #This is my first prototype of a failed ip login counter.
 #log_lines is representing data that would in a live environment be pulled from a file stored on the linux server.
 #The code below demonstrates the logic of checking if a ip address is incorrect and if its possible that might malicious intent
+with open("/home/lucas/projects/linux-server-monitor/data/test_auth.log", "r") as file:
+	log_lines = file.readlines()
 
-log_lines = [
-    "Failed password for admin from 203.0.113.5",
-    "Accepted password for lucy from 192.0.2.10",
-    "Failed password for root from 203.0.113.5",
-    "Failed password for root from 198.51.100.7",
-    "Failed password for admin from 203.0.113.5",
-    "Accepted password for lucy from 192.0.2.10",
-]
+print(log_lines)
 
 
 #This function checks for a word equating to failure and then stores the ip and the amount of times in failed_attempts

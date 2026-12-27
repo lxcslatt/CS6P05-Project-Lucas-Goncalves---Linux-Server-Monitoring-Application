@@ -1,0 +1,6 @@
+Dec 27 01:10:12 ubuntu sshd[1234]: Failed password for admin from 203.0.113.5 port 51234 ssh2
+Dec 27 01:11:05 ubuntu sshd[1235]: Accepted password for lucas from 192.0.2.10 port 51235 ssh2
+Dec 27 01:12:30 ubuntu sshd[1236]: Failed password for root from 203.0.113.5 port 51236 ssh2
+Dec 27 01:13:45 ubuntu sshd[1237]: Failed password for admin from 198.51.100.7 port 51237 ssh2
+Dec 27 01:14:20 ubuntu sshd[1238]: Failed password for admin from 203.0.113.5 port 51238 ssh2
+Dec 27 01:15:10 ubuntu sshd[1239]: Accepted password for lucas from 192.0.2.10 port 51239 ssh2
